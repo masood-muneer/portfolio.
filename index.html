@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talha Muneer – Portfolio</title>
+  <meta name="description" content="Portfolio of Talha Muneer - System Administrator & Cybersecurity Specialist">
+  <meta property="og:title" content="Talha Muneer – Portfolio">
+  <meta property="og:description" content="Cybersecurity-focused System Administrator Portfolio">
+  <meta property="og:image" content="masood.jpg.jpg">
+  <meta property="og:type" content="website">
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+    body{display:flex;background:#0a0a0a;color:#fff;transition:background 0.3s,color 0.3s;}
+    body.light{background:#f5f5f5;color:#222;}
+    a{text-decoration:none;color:inherit;}
+    img{max-width:100%;display:block;}
+
+    /* Sidebar */
+    .sidebar{width:220px;background:#111;padding:20px;position:fixed;height:100%;display:flex;flex-direction:column;align-items:center;}
+    .sidebar .logo{font-size:2rem;font-weight:bold;margin-bottom:10px;}
+    .sidebar h2{margin-bottom:20px;}
+    .sidebar nav a{display:block;margin:8px 0;padding:6px 0;transition:color 0.3s;}
+    .sidebar nav a:hover{color:#00ffcc;}
+    .hire-btn{margin:10px 0;padding:8px 14px;border:none;background:#00ffcc;color:#000;border-radius:6px;cursor:pointer;}
+    .social-links a{display:block;margin-top:8px;font-size:0.9rem;}
+    .toggle-theme{margin-top:20px;cursor:pointer;font-size:1.5rem;}
+
+    /* Particle background */
+    #particles-js{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;}
+
+    /* Main */
+    main{margin-left:240px;padding:20px;flex:1;}
+    section{margin-bottom:50px;}
+    h2{margin-bottom:15px;font-size:1.6rem;color:#00ffcc;}
+
+    /* Hero */
+    .hero{text-align:center;}
+    .profile-img{width:120px;height:120px;border-radius:50%;margin:0 auto 10px;border:3px solid #00ffcc;}
+
+    /* About Me */
+    #aboutme p{max-width:600px;margin:auto;font-size:1rem;line-height:1.6;text-align:center;}
+
+    /* Counters */
+    .counters{display:flex;justify-content:center;gap:20px;margin-top:20px;}
+    .counter-box{text-align:center;}
+    .counter-num{font-size:2rem;color:#00ffcc;}
+
+    /* Skills */
+    .skills-bar .skill{margin:8px 0;}
+    .bar{height:8px;background:#00ffcc;border-radius:4px;}
+
+    /* Projects */
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;}
+    .project img{border-radius:6px;}
+
+    /* Certificates */
+    .certificates-grid{display:flex;gap:15px;flex-wrap:wrap;}
+    .certificates-grid img{width:200px;border-radius:8px;}
+
+    /* Testimonials */
+    .testimonial-slider{display:flex;overflow-x:auto;gap:15px;padding:10px;}
+    .testimonial{background:#1a1a1a;padding:15px;border-radius:8px;min-width:250px;flex:0 0 auto;}
+    .testimonial img{width:40px;height:40px;border-radius:50%;margin-bottom:8px;}
+
+    /* Contact */
+    .contact-form input,.contact-form textarea{width:100%;padding:8px;margin:6px 0;border:none;border-radius:4px;}
+    .contact-form button{padding:8px 14px;background:#00ffcc;color:#000;border:none;border-radius:4px;cursor:pointer;}
+    .qr-container{text-align:center;margin-top:20px;}
+    .qr-container img{width:120px;border:2px solid #00ffcc;border-radius:8px;}
+
+    /* Like/View */
+    .like-view-section{text-align:center;margin-top:20px;}
+  </style>
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">TM</div>
+    <h2>Talha</h2>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#aboutme">About Me</a>
+      <a href="#summary">Summary</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#languages">Languages</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="hire-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+    <div class="social-links">
+      <a href="https://linkedin.com/in/talhamuneer" target="_blank">LinkedIn</a>
+      <a href="https://github.com/masoodmuneer0" target="_blank">GitHub</a>
+      <a href="mailto:talhamuneer258@gmail.com">Email</a>
+      <a href="https://wa.me/923186226162" target="_blank">WhatsApp</a>
+    </div>
+    <div class="toggle-theme" onclick="toggleTheme()">🌙</div>
+  </aside>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <img src="masood.jpg.jpg" class="profile-img" alt="Profile">
+      <h1>Hi, I'm <span class="typing">Talha Muneer</span></h1>
+      <p>System Administrator | Cybersecurity Specialist</p>
+    </section>
+
+    <!-- About Me -->
+    <section id="aboutme">
+      <h2>About Me</h2>
+      <p>I am a cybersecurity-focused System Administrator with 2+ years of experience in Windows/Linux servers, virtualization (VMware ESXi, Proxmox) and network security. Passionate about building secure, scalable IT infrastructures and solving complex technical challenges.</p>
+    </section>
+
+    <!-- Counters -->
+    <div class="counters">
+      <div class="counter-box"><div class="counter-num" data-count="2">0</div><p>Years Experience</p></div>
+      <div class="counter-box"><div class="counter-num" data-count="15">0</div><p>Projects</p></div>
+      <div class="counter-box"><div class="counter-num" data-count="5">0</div><p>Certificates</p></div>
+    </div>
+
+    <!-- Professional Summary -->
+    <section id="summary">
+      <h2>Professional Summary</h2>
+      <p>Cybersecurity-focused System Administrator with 2+ years of experience managing Windows/Linux servers, virtualization platforms, and network security. Skilled in VMware ESXi, Proxmox, SIEM (Wazuh), and firewall/VPN configuration. Dedicated to ensuring robust IT infrastructure and security compliance.</p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="service">System Administration</div>
+        <div class="service">Cybersecurity Audits</div>
+        <div class="service">Server Deployment</div>
+        <div class="service">Network Monitoring</div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-bar">
+        <div class="skill"><span>Linux</span><div class="bar" style="width:90%"></div></div>
+        <div class="skill"><span>VMware/Proxmox</span><div class="bar" style="width:85%"></div></div>
+        <div class="skill"><span>Networking</span><div class="bar" style="width:80%"></div></div>
+        <div class="skill"><span>Cybersecurity</span><div class="bar" style="width:75%"></div></div>
+      </div>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages">
+      <h2>Languages</h2>
+      <div class="languages-grid">
+        <div class="lang">English – Fluent</div>
+        <div class="lang">Urdu – Native</div>
+        <div class="lang">German – Basic</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project"><img src="images/project_placeholder.png" alt=""><p>SIEM Setup (Wazuh & Kibana)</p></div>
+        <div class="project"><img src="images/project_placeholder.png" alt=""><p>VMware ESXi Cluster</p></div>
+        <div class="project"><img src="images/project_placeholder.png" alt=""><p>Endpoint Security Deployment</p></div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates">
+      <h2>Certificates & Awards</h2>
+      <div class="certificates-grid">
+        <img src="certificate1.png" alt="Cybersecurity Certificate">
+        <img src="certificate2.png" alt="Digital Certificate">
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements">
+      <h2>Experience Timeline</h2>
+      <div class="timeline">
+        <div class="entry"><h3>2019–2023</h3><p>Bachelor’s Degree – MNS University of Agriculture Multan</p></div>
+        <div class="entry"><h3>2024–Present</h3><p>Master’s Degree – Foundation University Islamabad</p></div>
+        <div class="entry"><h3>2023–Present</h3><p>System Administrator – CSD Head Office, Rawalpindi</p></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial"><img src="images/user1.png" alt=""><p>“Talha is highly skilled in network security and server management.”</p></div>
+        <div class="testimonial"><img src="images/user2.png" alt=""><p>“Delivered our VMware infrastructure project flawlessly and on time.”</p></div>
+      </div>
+    </section>
+
+    <!-- Resume -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <button class="btn">View Resume</button>
+      <a href="resume.pdf.pdf" download class="btn">Download Resume</a>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="https://formspree.io/f/xayzkjbr" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="_replyto" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div class="contact-info">
+        <p>Email: talhamuneer258@gmail.com</p>
+        <p>Phone: +92 320 6805269</p>
+        <p>Location: Rawalpindi, Pakistan</p>
+      </div>
+      <div class="qr-container">
+        <h3>Scan to Connect on LinkedIn</h3>
+        <img src="qr.jpg.png" alt="LinkedIn QR">
+      </div>
+    </section>
+
+    <!-- Like & Viewer -->
+    <div class="like-view-section">
+      <button id="likeBtn">👍 Like <span id="likeCount">0</span></button>
+      <p>👁 Views: <span id="viewCount">0</span></p>
+    </div>
+  </main>
+
+  <!-- Particle Config -->
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 80 },
+        "color": { "value": ["#00ffcc", "#ff00ff", "#00ffff", "#ffffff"] },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.7 },
+        "size": { "value": 3 },
+        "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.5, "width": 1 },
+        "move": { "enable": true, "speed": 2 }
+      },
+      "interactivity": { "events": { "onhover": { "enable": true, "mode": "grab" } } }
+    });
+
+    function toggleTheme(){
+      document.body.classList.toggle('light');
+    }
+
+    // Animated Counters
+    const counters=document.querySelectorAll('.counter-num');
+    counters.forEach(counter=>{
+      const animate=()=>{
+        const target=+counter.getAttribute('data-count');
+        const current=+counter.innerText;
+        const increment=target/50;
+        if(current<target){
+          counter.innerText=Math.ceil(current+increment);
+          setTimeout(animate,40);
+        }else{
+          counter.innerText=target;
+        }
+      };
+      animate();
+    });
+  </script>
+</body>
+</html>
+
+
